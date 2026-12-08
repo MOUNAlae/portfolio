@@ -171,6 +171,9 @@
       overflow:hidden;background:white;border:1px solid var(--line);border-radius:var(--radius);box-shadow:0 14px 45px rgba(7,29,49,.07)
     }
     .project-inner{padding:clamp(26px,4vw,44px)}
+    .study-extension{margin-left:clamp(0px,5vw,76px);border-left:4px solid var(--teal)}
+    .study-extension .project-inner{padding:clamp(22px,3vw,34px)}
+    @media(max-width:760px){.study-extension{margin-left:0}}
     .project-labels{display:flex;justify-content:space-between;gap:18px;margin-bottom:18px;font-size:11px;font-weight:850;text-transform:uppercase;letter-spacing:.09em;color:var(--teal)}
     .project-labels span:last-child{color:var(--muted);text-align:right}
     .project-layout{display:grid;grid-template-columns:1.04fr .96fr;gap:36px;align-items:start}
@@ -381,7 +384,7 @@
             <p class="eyebrow">02 · Expérience</p>
             <h2>Trois expériences, trois axes d’ingénierie</h2>
           </div>
-          <p>Mon parcours en entreprise est complété par des études numériques réalisées en 2026 à partir de problématiques génériques de maintenance, fiabilité et performance.</p>
+          <p>Trois expériences en entreprise, chacune complétée par une étude d’ingénierie réalisée en 2026. Les missions de stage et les résultats des modèles sont identifiés séparément.</p>
         </div>
 
         <div class="experience-list">
@@ -406,6 +409,27 @@
             </div>
           </article>
 
+          <article class="project study-extension" id="novec-maint">
+            <div class="project-inner">
+              <div class="project-labels"><span>Étude complémentaire · 2026</span><span>Python · SQLite · CP-SAT · SimPy · Streamlit · Power BI</span></div>
+              <h3>NOVEC-MAINT-OPT-001 — Optimisation et digitalisation de la maintenance</h3>
+              <p class="project-summary">Démonstrateur de maintenance d’un parc générique, de l’analyse de fiabilité à l’optimisation des pièces, de la planification et du pilotage.</p>
+              <div class="metrics">
+                <div class="metric"><strong>192</strong><span>équipements simulés</span></div>
+                <div class="metric"><strong>1 851</strong><span>ordres de travail simulés</span></div>
+                <div class="metric"><strong>84,6 → 96 %</strong><span>taux de service simulé</span></div>
+                <div class="metric"><strong>−72,5 %</strong><span>délai moyen de remise en service simulé</span></div>
+              </div>
+              <ul class="project-list">
+                <li>Analyse de fiabilité Weibull, MTBF/MTTR, AMDEC et optimisation des périodicités.</li>
+                <li>Gestion des stocks ABC-XYZ, prévision Croston et optimisation CP-SAT sous contrainte budgétaire.</li>
+                <li>Simulation SimPy de sept scénarios, démarche DMAIC et analyse de sensibilité économique.</li>
+                <li>Prototype GMAO Streamlit/SQLite et tableau de bord Power BI de 35 mesures DAX ; 92 tests réussis selon le journal.</li>
+              </ul>
+              <div class="note"><strong>Cadre :</strong> étude de simulation sur un cas générique, réalisée en 2026 en prolongement du stage ; résultats du modèle, non mesurés en entreprise.</div>
+            </div>
+          </article>
+
           <article class="experience-card">
             <div class="experience-meta">Juillet – août 2024</div>
             <div>
@@ -416,6 +440,27 @@
             </div>
           </article>
 
+          <article class="project study-extension" id="ati-mro">
+            <div class="project-inner">
+              <div class="project-labels"><span>Étude complémentaire · 2026</span><span>OR-Tools CP-SAT · SimPy · Python · SQL · Power BI</span></div>
+              <h3>ATI-MRO-OPT-001 — Performance et planification MRO</h3>
+              <p class="project-summary">Modèle générique de maintenance en base reliant diagnostic de performance, optimisation sous contraintes, capacité, logistique et pilotage de chantier.</p>
+              <div class="metrics">
+                <div class="metric"><strong>13</strong><span>visites C modélisées</span></div>
+                <div class="metric"><strong>2 572</strong><span>tâches modélisées</span></div>
+                <div class="metric"><strong>−22,5 %</strong><span>makespan déterministe du cas de référence</span></div>
+                <div class="metric"><strong>4 000</strong><span>réplications du plan de simulation principal</span></div>
+              </div>
+              <ul class="project-list">
+                <li>Diagnostic TAT, cartographie SIPOC/BPMN/VSM et démarche DMAIC.</li>
+                <li>Ordonnancement RCPSP : comparaison de sept méthodes, charge-capacité et contraintes de ressources.</li>
+                <li>Kitting, qualité processus, AMDEC, 8D et CAPA ; prototype de pilotage Streamlit et tableau de bord Power BI (74 mesures DAX).</li>
+                <li>Analyse technico-économique et vérification numérique ; 128 tests automatisés réussis selon le journal de la révision 1.1.</li>
+              </ul>
+              <div class="note"><strong>Cadre :</strong> étude de simulation sur un cas générique, réalisée en 2026 en prolongement du stage ; résultats du modèle, non mesurés en entreprise.</div>
+            </div>
+          </article>
+
           <article class="experience-card">
             <div class="experience-meta">Août – septembre 2023</div>
             <div>
@@ -423,6 +468,27 @@
               <div class="experience-company">Maintenance aéronautique</div>
               <p>Stage d’observation d’opérations de maintenance sur avions commerciaux et familiarisation avec la documentation ATA, notamment ATA 27.</p>
               <div class="project-actions"><a class="button outline" href="#ata27-rams">Étude RAMS associée · 2026</a></div>
+            </div>
+          </article>
+
+          <article class="project study-extension" id="ata27-rams">
+            <div class="project-inner">
+              <div class="project-labels"><span>Étude complémentaire · 2026</span><span>SysML · Python · MATLAB/Simulink · CATIA V5 · ANSYS · Power BI</span></div>
+              <h3>ATA27-RAMS-001 — Ingénierie système et fiabilité</h3>
+              <p class="project-summary">Étude générique d’un système d’actionnement et de sa maintenabilité, inspirée de la thématique ATA 27 abordée pendant le stage.</p>
+              <div class="metrics">
+                <div class="metric"><strong>30</strong><span>exigences techniques</span></div>
+                <div class="metric"><strong>37</strong><span>modes de défaillance étudiés</span></div>
+                <div class="metric"><strong>598</strong><span>événements simulés</span></div>
+                <div class="metric"><strong>104</strong><span>tests réussis selon le journal</span></div>
+              </div>
+              <ul class="project-list">
+                <li>Analyse fonctionnelle, traçabilité SysML, AMDEC et arbres de défaillances génériques.</li>
+                <li>Analyse statistique de fiabilité et de maintenabilité sous Python/SQL ; étude Weibull et indicateurs MTBF/MTTR.</li>
+                <li>Modélisation et vérification numérique MATLAB/Simulink, CAO CATIA et calcul mécanique ANSYS.</li>
+                <li>Propositions de maintenance et tableau de bord Power BI.</li>
+              </ul>
+              <div class="note"><strong>Cadre :</strong> étude de simulation sur un cas générique, réalisée en 2026 en prolongement du stage ; résultats du modèle, non mesurés en entreprise.</div>
             </div>
           </article>
         </div>
@@ -462,68 +528,11 @@
             </div>
           </article>
 
-          <article class="project" id="ati-mro">
-            <div class="project-inner">
-              <div class="project-labels"><span>Étude pédagogique associée au stage ATI · 2026</span><span>OR-Tools CP-SAT · SimPy · Python · SQL · Power BI</span></div>
-              <h3>ATI-MRO-OPT-001 — Performance et planification MRO</h3>
-              <p class="project-summary">Modèle générique de maintenance en base reliant diagnostic de performance, optimisation sous contraintes, capacité, logistique et pilotage de chantier.</p>
-              <div class="metrics">
-                <div class="metric"><strong>13</strong><span>visites C synthétiques</span></div>
-                <div class="metric"><strong>2 572</strong><span>tâches modélisées</span></div>
-                <div class="metric"><strong>−22,5 %</strong><span>makespan déterministe du cas de référence</span></div>
-                <div class="metric"><strong>4 000</strong><span>réplications du plan de simulation principal</span></div>
-              </div>
-              <ul class="project-list">
-                <li>Diagnostic TAT, cartographie SIPOC/BPMN/VSM et démarche DMAIC.</li>
-                <li>Ordonnancement RCPSP : comparaison de sept méthodes, charge-capacité et contraintes de ressources.</li>
-                <li>Kitting, qualité processus, AMDEC, 8D et CAPA ; prototype de pilotage Streamlit et tableau de bord Power BI (74 mesures DAX).</li>
-                <li>Analyse technico-économique et vérification numérique ; 128 tests automatisés réussis selon le journal de la révision 1.1.</li>
-              </ul>
-              <div class="note"><strong>Périmètre et limites :</strong> Étude numérique réalisée après le stage de 2024, sur données fictives. Les réductions sont simulées, non obtenues chez ATI ; aucune validation opérationnelle aéronautique.</div>
-            </div>
-          </article>
+          
 
-          <article class="project" id="novec-maint">
-            <div class="project-inner">
-              <div class="project-labels"><span>Étude pédagogique associée au stage NOVEC · 2026</span><span>Python · SQLite · CP-SAT · SimPy · Streamlit · Power BI</span></div>
-              <h3>NOVEC-MAINT-OPT-001 — Optimisation et digitalisation de la maintenance</h3>
-              <p class="project-summary">Démonstrateur de maintenance d’un parc générique, de l’analyse de fiabilité à l’optimisation des pièces, de la planification et du pilotage.</p>
-              <div class="metrics">
-                <div class="metric"><strong>192</strong><span>équipements simulés</span></div>
-                <div class="metric"><strong>1 851</strong><span>ordres de travail synthétiques</span></div>
-                <div class="metric"><strong>84,6 → 96 %</strong><span>taux de service simulé</span></div>
-                <div class="metric"><strong>−72,5 %</strong><span>délai moyen de remise en service simulé</span></div>
-              </div>
-              <ul class="project-list">
-                <li>Analyse de fiabilité Weibull, MTBF/MTTR, AMDEC et optimisation des périodicités.</li>
-                <li>Gestion des stocks ABC-XYZ, prévision Croston et optimisation CP-SAT sous contrainte budgétaire.</li>
-                <li>Simulation SimPy de sept scénarios, démarche DMAIC et analyse de sensibilité économique.</li>
-                <li>Prototype GMAO Streamlit/SQLite et tableau de bord Power BI de 35 mesures DAX ; 92 tests réussis selon le journal.</li>
-              </ul>
-              <div class="note"><strong>Périmètre et limites :</strong> Modèle générique réalisé en 2026, distinct des données historiques du stage. Les gains sont conditionnels aux hypothèses et non observés chez NOVEC. Les coûts d’immobilisation demandent une validation terrain.</div>
-            </div>
-          </article>
+          
 
-          <article class="project" id="ata27-rams">
-            <div class="project-inner">
-              <div class="project-labels"><span>Étude pédagogique associée au stage RAM · 2026</span><span>SysML · Python · MATLAB/Simulink · CATIA V5 · ANSYS · Power BI</span></div>
-              <h3>ATA27-RAMS-001 — Ingénierie système et fiabilité</h3>
-              <p class="project-summary">Étude générique d’un système d’actionnement et de sa maintenabilité, inspirée de la thématique ATA 27 abordée pendant le stage.</p>
-              <div class="metrics">
-                <div class="metric"><strong>30</strong><span>exigences techniques</span></div>
-                <div class="metric"><strong>37</strong><span>modes de défaillance étudiés</span></div>
-                <div class="metric"><strong>598</strong><span>événements synthétiques</span></div>
-                <div class="metric"><strong>104</strong><span>tests réussis selon le journal</span></div>
-              </div>
-              <ul class="project-list">
-                <li>Analyse fonctionnelle, traçabilité SysML, AMDEC et arbres de défaillances génériques.</li>
-                <li>Analyse statistique de fiabilité et de maintenabilité sous Python/SQL ; étude Weibull et indicateurs MTBF/MTTR.</li>
-                <li>Modélisation et vérification numérique MATLAB/Simulink, CAO CATIA et calcul mécanique ANSYS.</li>
-                <li>Propositions de maintenance et tableau de bord Power BI.</li>
-              </ul>
-              <div class="note"><strong>Périmètre et limites :</strong> Données synthétiques et modèle générique de 2026, non données de RAM ou d’un constructeur. Aucun essai physique, aucune qualification et aucune validation d’un système aéronautique réel.</div>
-            </div>
-          </article>
+          
 
           <article class="project" id="mia-m07">
             <div class="project-inner">
