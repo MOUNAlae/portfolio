@@ -194,6 +194,8 @@
     .visual img{display:block;width:100%;height:auto;object-fit:contain;background:white}
     .visual-caption{padding:10px 13px;border-top:1px solid var(--line);color:var(--muted);font-size:11px}
     .project-actions{display:flex;flex-wrap:wrap;gap:9px;margin-top:20px}
+    .technical-note{background:#f5f9fa;padding:12px 15px;border:1px solid var(--line);border-radius:10px}
+    .technical-note summary{color:var(--teal)}
     details{margin-top:17px;border-top:1px solid var(--line);padding-top:15px}
     summary{cursor:pointer;color:var(--ink);font-size:13px;font-weight:850}
     details p{margin:10px 0 0;color:var(--muted);font-size:14px}
@@ -318,7 +320,7 @@
     <div class="proof-strip" aria-label="Quelques preuves de travail">
       <div class="wrap proof-grid">
         <div class="proof-stat"><strong>50</strong><span>interfaces fonctionnelles structurées chez NOVEC</span></div>
-        <div class="proof-stat"><strong>7,41 %</strong><span>%GRR Study sur le scénario qualité DAI, données synthétiques</span></div>
+        <div class="proof-stat"><strong>7,41 %</strong><span>%GRR Study du scénario métrologique DAI</span></div>
         <div class="proof-stat"><strong>57</strong><span>tests pytest sur l’outil Python de pré-dimensionnement</span></div>
         <div class="proof-stat"><strong>30/30</strong><span>exigences vérifiées sur MEA-EMS-001</span></div>
       </div>
@@ -502,7 +504,7 @@
             <p class="eyebrow">03 · Projets sélectionnés</p>
             <h2>Des preuves techniques, avec les limites clairement déclarées</h2>
           </div>
-          <p>Chaque projet est présenté comme une démarche d’ingénierie : problème, méthode, résultats, vérifications et limites — sans transformer un exercice pédagogique en validation industrielle.</p>
+          <p>De la conception à la performance industrielle : méthodes, outils, résultats de calcul et démonstrateurs numériques. Les conditions de validation sont précisées dans les fiches techniques.</p>
         </div>
 
         <div class="projects-grid">
@@ -521,10 +523,10 @@
               <ul class="project-list">
                 <li><strong>AERO-STRUCT :</strong> CAO paramétrique CATIA, calculs analytiques, ANSYS MAPDL, optimisation masse-fréquence et tolérancement ; fréquence propre de référence 56,5 → 105,3 Hz.</li>
                 <li><strong>INDUSTRIALIZATION :</strong> DFM/DFA, EBOM/MBOM, montage d’usinage, PFMEA, capacité, SimPy, Make or Buy ; coût estimé de 189,57 € par produit.</li>
-                <li><strong>SUPPLIER-QUALITY :</strong> 4 320 mesures synthétiques, SPC, MSA, Gage R&amp;R, capabilité, FAI pédagogique, 8D et évaluation de six fournisseurs fictifs.</li>
+                <li><strong>SUPPLIER-QUALITY :</strong> 4 320 mesures simulées, SPC, MSA, Gage R&amp;R, capabilité, dossier FAI de démonstration, 8D et évaluation de six fournisseurs dans le modèle.</li>
                 <li><strong>DIGITAL-FACTORY :</strong> Odoo Community, prototype MES et gestion de configuration, PostgreSQL, MQTT/Node-RED, ETL, Power BI et simulation what-if.</li>
               </ul>
-              <div class="note"><strong>Périmètre et limites :</strong> Données synthétiques, aucune fabrication ni qualification. Matrice V&amp;V : 20 conformes, 5 partiellement conformes et 2 non conformes. Masse cible non atteinte ; fréquence sensible aux hypothèses de jonction. Le calcul de référence nécessite une confirmation expérimentale. Le démonstrateur numérique n’est pas destiné à un usage aéronautique.</div>
+              <details class="technical-note"><summary>Cadre technique et validation</summary><p>Démonstrateur numérique sans fabrication ni qualification. V&amp;V : 20 exigences conformes, 5 partielles et 2 non conformes. Masse cible non atteinte ; fréquence sensible aux jonctions, à confirmer expérimentalement.</p></details>
             </div>
           </article>
 
@@ -546,7 +548,7 @@
               <ul class="project-list">
                 <li>Analyse du besoin et étude d’une solution d’automatisation adaptée au contexte industriel.</li>
               </ul>
-              <div class="note"><strong>Périmètre et limites :</strong> Projet en cours : aucun résultat final ou gain industriel revendiqué.</div>
+              <div class="note"><strong>Avancement :</strong> projet industriel en cours, résultats définitifs à venir.</div>
             </div>
           </article>
 
@@ -556,7 +558,7 @@
               <div class="project-layout">
                 <div>
                   <h3>EMA-120 — Performance industrielle &amp; Industry 4.0</h3>
-                  <p class="project-summary">Étude d’une ligne fictive de sept postes : structurer les données, identifier le goulot ST50, analyser les pertes et construire un scénario d’amélioration documenté.</p>
+                  <p class="project-summary">Modélisation d’une ligne de production de sept postes : structurer les données, identifier le goulot ST50, analyser les pertes et construire un scénario d’amélioration documenté.</p>
                   <div class="metrics">
                     <div class="metric"><strong>157,2 u/j</strong><span>sortie initiale du jeu de données, pour une demande de 210 u/j</span></div>
                     <div class="metric"><strong>83,34 %</strong><span>TRS initial calculé sur le poste contraignant ST50</span></div>
@@ -569,7 +571,7 @@
                     <li>Plan combinant rééquilibrage, FIFO, SMED, maintenance et qualité, avec comparaison Avant/Après et business case.</li>
                     <li>Pipeline Python, analyses Excel et dashboard Power BI ; 21 contrôles de données et cinq tests de comptage des rebuts.</li>
                   </ul>
-                  <div class="note"><strong>Limites :</strong> données synthétiques, sans validation terrain. Le scénario couvre 90,10 % de la demande ; le TRS futur reste non calculé. Les gains et le ROI sont des estimations à confirmer par des pilotes.</div>
+                  <details class="technical-note"><summary>Cadre technique et validation</summary><p>Le scénario simulé couvre 90,10 % de la demande ; TRS futur non calculé. Gains et ROI estimés, à confirmer par des pilotes.</p></details>
                   <div class="project-actions">
                     <a class="button dark" href="https://github.com/MOUNAlae/industrial-performance-industry4.0" target="_blank" rel="noopener">Voir le dépôt GitHub</a>
                     <a class="button outline" href="https://github.com/MOUNAlae/industrial-performance-industry4.0/blob/main/docs/EMA120_Final_Technical_Report.pdf" target="_blank" rel="noopener">Rapport technique</a>
@@ -579,7 +581,7 @@
                 <div class="visual-stack">
                   <div class="visual">
                     <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/MOUNAlae/industrial-performance-industry4.0/main/images/01_daily_output_vs_demand.png" alt="Production journalière EMA-120 comparée à la demande de 210 unités par jour">
-                    <div class="visual-caption">État initial synthétique : sortie journalière et écart à la demande.</div>
+                    <div class="visual-caption">Scénario de référence : sortie journalière et écart à la demande.</div>
                   </div>
                   <div class="visual">
                     <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/MOUNAlae/industrial-performance-industry4.0/main/images/02_station_effective_load.png" alt="Charge effective des sept postes EMA-120 comparée au takt, avec ST50 comme goulot">
@@ -601,15 +603,15 @@
                     <div class="metric"><strong>108 285</strong><span>éléments sur le maillage CFD M2</span></div>
                     <div class="metric"><strong>67,434 Pa</strong><span>perte de pression totale M2</span></div>
                     <div class="metric"><strong>3,696</strong><span>y+ moyen M2</span></div>
-                    <div class="metric"><strong>7,41 %</strong><span>%GRR Study du MSA synthétique</span></div>
+                    <div class="metric"><strong>7,41 %</strong><span>%GRR Study du scénario MSA</span></div>
                   </div>
                   <ul class="project-list">
                     <li>Conception CATIA V5 du conduit en deux demi-coquilles UPPER/LOWER, avec assemblage et mise en plan.</li>
                     <li>Comparaison de trois maillages et contrôle de la conservation massique, du y+ et de la perte de pression.</li>
                     <li>Gamme composite, Process Flow Diagram, outillages conceptuels, drapage, collage et contrôles.</li>
-                    <li>CTQ/KPC, PFMEA, plan de contrôle, MSA, SPC et capabilité sur un dataset synthétique.</li>
+                    <li>CTQ/KPC, PFMEA, plan de contrôle, MSA, SPC et capabilité sur un jeu de mesures simulées.</li>
                   </ul>
-                  <div class="note"><strong>Limites :</strong> aucune fabrication ni validation expérimentale. ΔPt varie encore de 6,38 % entre M1 et M2, donc l’indépendance stricte du maillage n’est pas démontrée. Les gains qualité avant/après sont synthétiques.</div>
+                  <details class="technical-note"><summary>Cadre technique et validation</summary><p>aucune fabrication ni validation expérimentale. ΔPt varie encore de 6,38 % entre M1 et M2, donc l’indépendance stricte du maillage n’est pas démontrée. Les gains qualité avant/après relèvent du scénario simulé.</p></details>
                   <div class="project-actions">
                     <a class="button dark" href="https://github.com/MOUNAlae/dai-comp-001-duct-air-inlet" target="_blank" rel="noopener">Voir le dépôt GitHub</a>
                   </div>
@@ -648,7 +650,7 @@
                     <li>Comparaison ANSYS sur trois tailles de maillage et analyse modale de dix modes.</li>
                     <li>Interface Tkinter, export CSV, Ruff, GitHub Actions et release v1.0.1.</li>
                   </ul>
-                  <div class="note"><strong>Limites :</strong> modèle Euler–Bernoulli, matériau linéaire élastique, petites déformations, charge ponctuelle et absence de validation expérimentale. Les tests vérifient le code, pas la sécurité d’une pièce réelle.</div>
+                  <details class="technical-note"><summary>Cadre technique et validation</summary><p>modèle Euler–Bernoulli, matériau linéaire élastique, petites déformations, charge ponctuelle et absence de validation expérimentale. Les tests vérifient le code, pas la sécurité d’une pièce réelle.</p></details>
                   <div class="project-actions">
                     <a class="button dark" href="https://github.com/MOUNAlae/outil-predimensionnement-poutre" target="_blank" rel="noopener">Voir le dépôt GitHub</a>
                     <a class="button outline" href="https://github.com/MOUNAlae/outil-predimensionnement-poutre/tree/main/validation_ansys" target="_blank" rel="noopener">Validation ANSYS</a>
@@ -681,7 +683,7 @@
                     <li>Scénarios de panne, bilan de puissance et matrice de vérification reliant exigences, méthodes et preuves.</li>
                     <li>Parité nominale Python–Simulink sur 7 200 échantillons et 16 signaux.</li>
                   </ul>
-                  <div class="note"><strong>Limites :</strong> architecture fonctionnelle simplifiée et non certifiée ; pas de transitoires électriques rapides, court-circuit, thermique détaillée ou validation exhaustive de toutes les pannes sous Stateflow.</div>
+                  <details class="technical-note"><summary>Cadre technique et validation</summary><p>architecture fonctionnelle simplifiée et non certifiée ; pas de transitoires électriques rapides, court-circuit, thermique détaillée ou validation exhaustive de toutes les pannes sous Stateflow.</p></details>
                   <div class="project-actions">
                     <a class="button dark" href="https://github.com/MOUNAlae/MEA-EMS-001" target="_blank" rel="noopener">Voir le dépôt GitHub</a>
                     <a class="button outline" href="https://github.com/MOUNAlae/MEA-EMS-001/blob/main/07_results/reports/final_project_validation_report.md" target="_blank" rel="noopener">Rapport de validation</a>
@@ -713,7 +715,7 @@
                     <li>V2 : deux longerons et cinq nervures ; architecture renforcée et résultats nettement réduits.</li>
                     <li>Résolution d’un problème de contacts sous ANSYS Student par simplification en un corps continu.</li>
                   </ul>
-                  <div class="note"><strong>Conclusion correcte :</strong> V2 respecte le critère de limite élastique pour ce cas statique simplifié. La charge de 300 N n’est pas dérivée d’un vrai cas de vol, aucune convergence de maillage n’est documentée et aucun critère admissible de déformation n’a été défini.</div>
+                  <details class="technical-note"><summary>Cadre technique et validation</summary><p>V2 respecte le critère de limite élastique pour ce cas statique simplifié. La charge de 300 N n’est pas dérivée d’un vrai cas de vol, aucune convergence de maillage n’est documentée et aucun critère admissible de déformation n’a été défini.</p></details>
                 </div>
                 <div class="visual">
                   <img loading="lazy" decoding="async" src="assets/screenshots/03_NACA5415.png" alt="Comparaison V1 et V2 de la structure interne d’aile NACA 5415">
@@ -742,7 +744,7 @@
                     <li>Vérifications conceptuelles de portance, puissance, carburant, CG et stabilité.</li>
                     <li>Participation à un démonstrateur réduit ayant effectué un essai en vol court.</li>
                   </ul>
-                  <div class="note"><strong>Limites :</strong> les objectifs 12 km / 20 h / 130 kg concernent le concept grandeur mission. Le démonstrateur réduit ne valide pas ces performances. Pas de CFD avion complet, de dimensionnement EF détaillé ni de validation moteur/hélice à 12 km.</div>
+                  <details class="technical-note"><summary>Cadre technique et validation</summary><p>les objectifs 12 km / 20 h / 130 kg concernent le concept grandeur mission. Le démonstrateur réduit ne valide pas ces performances. Pas de CFD avion complet, de dimensionnement EF détaillé ni de validation moteur/hélice à 12 km.</p></details>
                 </div>
                 <div class="visual">
                   <img loading="lazy" decoding="async" src="assets/screenshots/04_UAV_ISR.png" alt="Concept UAV ISR sous OpenVSP et éléments de performance">
